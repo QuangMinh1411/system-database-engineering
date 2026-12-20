@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Bento Docs Hub — lộ trình System & Database Engineering 60 tuần.">
+  <title>Bento Docs Hub · System & Database Roadmap</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script defer src="./assets/roadmap-data.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung chính</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a href="#overview" class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span><strong>Bento Docs Hub</strong><small>System &amp; Database</small></span>
+      </a>
+      <div class="workspace"><span class="workspace-icon" aria-hidden="true">DB</span><div><strong>Engineering roadmap</strong><small>60 tuần · 420 ngày</small></div></div>
+      <nav id="navigation" aria-label="Điều hướng chính">
+        <div class="nav-label">Workspace</div>
+        <a href="#overview" data-page="overview"><span aria-hidden="true">▦</span>Tổng quan</a>
+        <a href="#quarters" data-page="quarters"><span aria-hidden="true">◈</span>5 quý</a>
+        <a href="#projects" data-page="projects"><span aria-hidden="true">▤</span>14 dự án tháng</a>
+        <a href="#weeks" data-page="weeks"><span aria-hidden="true">▥</span>60 tuần</a>
+        <a href="#days" data-page="days"><span aria-hidden="true">☷</span>420 ngày học</a>
+        <a href="#calendar" data-page="calendar"><span aria-hidden="true">▣</span>Lịch học</a>
+        <div class="nav-label">Thư viện</div>
+        <a href="#resources" data-page="resources"><span aria-hidden="true">▧</span>Tài liệu</a>
+        <a href="#settings" data-page="settings"><span aria-hidden="true">⚙</span>Cài đặt &amp; sao lưu</a>
+      </nav>
+      <div class="sidebar-bottom" id="sideProgress"></div>
+    </aside>
+    <button class="mobile-overlay" id="mobileOverlay" aria-label="Đóng menu" hidden></button>
+    <section class="main-shell">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-btn menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><strong id="breadcrumb">Tổng quan</strong></div>
+        <button class="search-button" id="openSearch"><span aria-hidden="true">⌕</span><span>Tìm tài liệu, ngày học...</span><kbd>Ctrl K</kbd></button>
+        <button class="icon-btn" id="themeToggle" title="Đổi giao diện" aria-label="Đổi giao diện">☼</button>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer>System &amp; Database Roadmap <span>·</span> Dữ liệu học tập được lưu trên thiết bị này.</footer>
+    </section>
+  </div>
+  <dialog id="dayDialog" class="day-dialog" aria-labelledby="dayTitle">
+    <header class="drawer-header">
+      <div><div class="eyebrow" id="dayMeta"></div><h2 id="dayTitle"></h2></div>
+      <button class="icon-btn" id="closeDay" aria-label="Đóng bài học">×</button>
+    </header>
+    <div id="dayContent" class="drawer-content"></div>
+    <div id="dayFooter" class="drawer-footer"></div>
+  </dialog>
+  <dialog id="searchDialog" class="search-dialog" aria-label="Tìm kiếm toàn bộ lộ trình">
+    <div class="search-input-row"><span aria-hidden="true">⌕</span><input id="searchInput" placeholder="Tìm chủ đề, W01-D1, SQL, tài liệu..." autocomplete="off" aria-label="Tìm kiếm"><button class="icon-btn" id="closeSearch" aria-label="Đóng tìm kiếm">×</button></div>
+    <div id="searchResults" class="search-results"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">Vui lòng bật JavaScript để sử dụng bộ theo dõi lộ trình.</p></noscript>
+</body>
+</html>
